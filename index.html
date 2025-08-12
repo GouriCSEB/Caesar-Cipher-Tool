@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caesar Cipher Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Caesar Cipher Tool</h1>
+
+    <label for="inputText">Enter Text:</label>
+    <textarea id="inputText" rows="4" placeholder="Type your message here..."></textarea>
+
+    <label for="shift">Shift Value:</label>
+    <input type="number" id="shift" value="3" min="1" max="25"/>
+
+    <div class="buttons">
+      <button onclick="encryptText()">Encrypt</button>
+      <button onclick="decryptText()">Decrypt</button>
+    </div>
+
+    <h3>🔎 Result:</h3>
+    <div id="resultText" class="result-box"></div>
+  </div>
+
+  <script src="cipher.js"></script>
+</body>
+</html>
